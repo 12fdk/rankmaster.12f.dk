@@ -9,7 +9,7 @@ Guidance for Claude Code (claude.ai/code) working in this repository.
 
 ## 1. What this is
 
-The marketing landing page for **RankMaster: Guess the Rank**, an iOS game by **12F ApS**
+The marketing landing page for **RankMaster: Daily Trivia Quiz**, an iOS game by **12F ApS**
 (Danish company, CVR 45362957).
 
 | | |
@@ -18,7 +18,7 @@ The marketing landing page for **RankMaster: Guess the Rank**, an iOS game by **
 | Repo | `12fdk/rankmaster.12f.dk` |
 | Framework | **Astro 5**, static output, **pnpm** |
 | Hosting | **GitHub Pages**, custom domain via `public/CNAME` |
-| App Store | https://apps.apple.com/us/app/rankmaster-guess-the-rank/id6810373394 |
+| App Store | https://apps.apple.com/us/app/rankmaster-daily-trivia-quiz/id6810373394 |
 | App Store ID | `6810373394` |
 | Bundle id | `12f.RankMaster` |
 | Team id | `9643M8PZU4` |

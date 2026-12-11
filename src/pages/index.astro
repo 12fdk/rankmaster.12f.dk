@@ -35,7 +35,9 @@ import {
   ONE_LINER,
 } from "../consts";
 
-const title = "RankMaster — the quiz where nearly right still scores";
+// The App Store name leads the title so the brand query ("rankmaster") and the
+// category ("trivia quiz") both match; the tail is MESSAGING.md §8's short form.
+const title = "RankMaster: Daily Trivia Quiz — nearly right still scores";
 const description =
   "Ten questions a day. Slide to your guess instead of picking one, and see exactly how close you were. A free iPhone game with no ads, no sign-up and no tracking.";
 
@@ -49,10 +51,13 @@ const appSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "VideoGame",
+      // VideoGame is a SoftwareApplication subtype; MobileApplication states it
+      // outright for parsers that do not follow the type hierarchy.
+      "@type": ["VideoGame", "MobileApplication"],
       "@id": APP_ID_ANCHOR,
       name: APP_NAME,
-      alternateName: "RankMaster",
+      // The launch name is kept so old links and searches still resolve to the app.
+      alternateName: ["RankMaster", "RankMaster: Guess the Rank"],
       url: `${SITE}/`,
       description: ONE_LINER,
       applicationCategory: "GameApplication",

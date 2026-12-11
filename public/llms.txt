@@ -1,4 +1,4 @@
-# RankMaster: Guess the Rank
+# RankMaster: Daily Trivia Quiz
 
 > RankMaster is an iPhone game where every question states a fact with the rank
 > removed — "Australia is the __ largest country on Earth" — and you slide to
@@ -53,7 +53,7 @@ Full detail: https://rankmaster.12f.dk/privacy-policy.html
 - Price: free.
 - Languages: English, Danish, German, Spanish, French, Italian, Dutch,
   Norwegian (Bokmål), Portuguese (Brazil), Swedish.
-- App Store: https://apps.apple.com/us/app/rankmaster-guess-the-rank/id6810373394
+- App Store: https://apps.apple.com/us/app/rankmaster-daily-trivia-quiz/id6810373394
 
 ## Pages
 

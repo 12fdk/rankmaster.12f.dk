@@ -9,10 +9,10 @@ export const WEBSITE_ID = `${SITE}/#website`;
 export const APP_ID_ANCHOR = `${SITE}/#app`;
 
 /** The app. */
-export const APP_NAME = "RankMaster: Guess the Rank";
+export const APP_NAME = "RankMaster: Daily Trivia Quiz";
 export const APP_SHORT_NAME = "RankMaster";
 export const APP_ID = "6810373394";
-export const APP_STORE_URL = `https://apps.apple.com/us/app/rankmaster-guess-the-rank/id${APP_ID}`;
+export const APP_STORE_URL = `https://apps.apple.com/us/app/rankmaster-daily-trivia-quiz/id${APP_ID}`;
 export const BUNDLE_ID = "12f.RankMaster";
 export const MIN_IOS = "17.6";
 
